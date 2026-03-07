@@ -1,0 +1,14 @@
+>>> cc
+
+
+
+>>> ld
+
+
+LX51 LINKER/LOCATER V4.66.100.0 - SN: K1DZC-I1J0SC
+COPYRIGHT Copyright (C) 1995-2021, Arm Limited or its Affiliates. All rights reserved.
+@d:\software\ComputerSoftwareData\51\10_second_challenge\build\Debug\10_second_challenge.lnp .\build\Debug\.obj\src\Com\Com_Util.o,.\build\Debug\.obj\src\Dri\Dri_Timer0.o,.\build\Debug\.obj\src\Int\Int_DigitalTube.o,.\build\Debug\.obj\src\Int\botton.o,.\build\Debug\.obj\src\main.o TO .\build\Debug\10_second_challenge
+PRINT(.\build\Debug\10_second_challenge.map) REMOVEUNUSED
+
+Program Size: data=95.0 xdata=0 const=0 code=1446
+LX51 RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

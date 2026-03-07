@@ -1,0 +1,79 @@
+{
+    "name": "10_second_challenge",
+    "target": "Debug",
+    "toolchain": "Keil_C51",
+    "toolchainLocation": "d:\\software\\ComputerSoftware\\keil5\\C51",
+    "toolchainCfgFile": "c:\\Users\\guo12321\\.vscode\\extensions\\cl.eide-3.26.4\\res\\data\\models/8051.keil.model.json",
+    "buildMode": "normal|multhread",
+    "showRepathOnLog": true,
+    "threadNum": 20,
+    "rootDir": "d:\\工作与学习\\Desktop\\新建文件夹\\10_seconds_challege\\10_second_challenge",
+    "dumpPath": "build\\Debug",
+    "outDir": "build\\Debug",
+    "incDirs": [
+        "inc",
+        "../../../ComputerSoftware/keil5/C51/INC/STC",
+        "../../../../../software/ComputerSoftware/keil5/C51/INC",
+        "src",
+        "src/Int",
+        "src/Dri",
+        "src/Com"
+    ],
+    "libDirs": [],
+    "defines": [
+        "__UVISION_VERSION=526"
+    ],
+    "sourceList": [
+        "src/Com/Com_Util.c",
+        "src/Dri/Dri_Timer0.c",
+        "src/Int/Int_DigitalTube.c",
+        "src/Int/botton.c",
+        "src/main.c"
+    ],
+    "alwaysInBuildSources": [],
+    "sourceParams": {},
+    "options": {
+        "version": 2,
+        "afterBuildTasks": [],
+        "asm-compiler": {},
+        "beforeBuildTasks": [],
+        "c/cpp-compiler": {
+            "optimization-level": "level-8",
+            "optimization-type": "SPEED",
+            "optimization": "8,SPEED"
+        },
+        "global": {
+            "ram-mode": "SMALL",
+            "rom-mode": "LARGE"
+        },
+        "linker": {
+            "output-format": "elf",
+            "remove-unused": true
+        }
+    },
+    "env": {
+        "workspaceFolder": "d:\\工作与学习\\Desktop\\新建文件夹\\10_seconds_challege\\10_second_challenge",
+        "workspaceFolderBasename": "10_second_challenge",
+        "OutDir": "d:\\工作与学习\\Desktop\\新建文件夹\\10_seconds_challege\\10_second_challenge\\build\\Debug",
+        "OutDirRoot": "build",
+        "OutDirBase": "build\\Debug",
+        "ProjectName": "10_second_challenge",
+        "ConfigName": "Debug",
+        "ProjectRoot": "d:\\工作与学习\\Desktop\\新建文件夹\\10_seconds_challege\\10_second_challenge",
+        "ExecutableName": "d:\\工作与学习\\Desktop\\新建文件夹\\10_seconds_challege\\10_second_challenge\\build\\Debug\\10_second_challenge",
+        "ChipPackDir": "",
+        "ChipName": "",
+        "SYS_Platform": "win32",
+        "SYS_DirSep": "\\",
+        "SYS_DirSeparator": "\\",
+        "SYS_PathSep": ";",
+        "SYS_PathSeparator": ";",
+        "SYS_EOL": "\r\n",
+        "EIDE_BUILDER_DIR": "c:\\Users\\guo12321\\.vscode\\extensions\\cl.eide-3.26.4\\res\\tools\\win32\\unify_builder",
+        "EIDE_BINARIES_VER": "12.1.1",
+        "EIDE_MSYS": "C:\\Users\\guo12321\\.eide\\bin\\builder\\msys\\bin",
+        "EIDE_PY3_CMD": "C:\\Users\\guo12321\\.eide\\bin\\python36\\python3.exe",
+        "ToolchainRoot": "d:\\software\\ComputerSoftware\\keil5\\C51"
+    },
+    "sysPaths": []
+}

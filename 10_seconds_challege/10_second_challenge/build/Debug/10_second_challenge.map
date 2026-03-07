@@ -1,0 +1,338 @@
+LX51 LINKER/LOCATER V4.66.100.0                                                         03/06/2026  23:24:38  PAGE 1
+
+
+LX51 LINKER/LOCATER V4.66.100.0, INVOKED BY:
+D:\SOFTWARE\COMPUTERSOFTWARE\KEIL5\C51\BIN\LX51.EXE .\BUILD\DEBUG\.OBJ\SRC\COM\COM_UTIL.O, .\BUILD\DEBUG\.OBJ\SRC\DRI\DR
+>> I_TIMER0.O, .\BUILD\DEBUG\.OBJ\SRC\INT\INT_DIGITALTUBE.O, .\BUILD\DEBUG\.OBJ\SRC\INT\BOTTON.O, .\BUILD\DEBUG\.OBJ\SRC
+>> \MAIN.O TO .\BUILD\DEBUG\10_SECOND_CHALLENGE PRINT (.\build\Debug\10_second_challenge.map) REMOVEUNUSED
+
+
+CPU MODE:     8051 MODE
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  .\BUILD\DEBUG\.OBJ\SRC\COM\COM_UTIL.O (COM_UTIL)
+         COMMENT TYPE 0: C51 V9.60.7.0
+  .\BUILD\DEBUG\.OBJ\SRC\DRI\DRI_TIMER0.O (DRI_TIMER0)
+         COMMENT TYPE 0: C51 V9.60.7.0
+  .\BUILD\DEBUG\.OBJ\SRC\INT\INT_DIGITALTUBE.O (INT_DIGITALTUBE)
+         COMMENT TYPE 0: C51 V9.60.7.0
+  .\BUILD\DEBUG\.OBJ\SRC\INT\BOTTON.O (BOTTON)
+         COMMENT TYPE 0: C51 V9.60.7.0
+  .\BUILD\DEBUG\.OBJ\SRC\MAIN.O (MAIN)
+         COMMENT TYPE 0: C51 V9.60.7.0
+  D:\SOFTWARE\COMPUTERSOFTWARE\KEIL5\C51\LIB\C51S.LIB (?C_STARTUP)
+         COMMENT TYPE 1: A51 / ASM51 Assembler
+  D:\SOFTWARE\COMPUTERSOFTWARE\KEIL5\C51\LIB\C51S.LIB (?C?LMUL)
+         COMMENT TYPE 1: A51 / ASM51 Assembler
+  D:\SOFTWARE\COMPUTERSOFTWARE\KEIL5\C51\LIB\C51S.LIB (?C?ULDIV)
+         COMMENT TYPE 1: A51 / ASM51 Assembler
+  D:\SOFTWARE\COMPUTERSOFTWARE\KEIL5\C51\LIB\C51S.LIB (?C?ULCMP)
+         COMMENT TYPE 1: A51 / ASM51 Assembler
+  D:\SOFTWARE\COMPUTERSOFTWARE\KEIL5\C51\LIB\C51S.LIB (?C?ICALL)
+         COMMENT TYPE 1: A51 / ASM51 Assembler
+  D:\SOFTWARE\COMPUTERSOFTWARE\KEIL5\C51\LIB\C51S.LIB (?C_INIT)
+         COMMENT TYPE 1: A51 / ASM51 Assembler
+
+
+ACTIVE MEMORY CLASSES OF MODULE:  .\BUILD\DEBUG\10_SECOND_CHALLENGE (COM_UTIL)
+
+BASE        START       END         USED      MEMORY CLASS
+==========================================================
+C:000000H   C:000000H   C:00FFFFH   0005A6H   CODE
+I:000000H   I:000000H   I:00007FH   00005EH   DATA
+I:000000H   I:000000H   I:0000FFH   000001H   IDATA
+
+
+MEMORY MAP OF MODULE:  .\BUILD\DEBUG\10_SECOND_CHALLENGE (COM_UTIL)
+
+
+START     STOP      LENGTH    ALIGN  RELOC    MEMORY CLASS   SEGMENT NAME
+=========================================================================
+
+* * * * * * * * * * *   D A T A   M E M O R Y   * * * * * * * * * * * * *
+000000H   000007H   000008H   ---    AT..     DATA           "REG BANK 0"
+000008H   000025H   00001EH   BYTE   UNIT     DATA           ?DT?INT_DIGITALTUBE
+000026H   00003FH   00001AH   BYTE   UNIT     DATA           ?DT?MAIN
+000040H   00004BH   00000CH   BYTE   UNIT     DATA           ?DT?DRI_TIMER0
+00004CH   000057H   00000CH   BYTE   UNIT     DATA           ?DT?BOTTON
+000058H   00005DH   000006H   BYTE   UNIT     DATA           _DATA_GROUP_
+00005EH   00005EH   000001H   BYTE   UNIT     IDATA          ?STACK
+
+* * * * * * * * * * *   C O D E   M E M O R Y   * * * * * * * * * * * * *
+000000H   000002H   000003H   ---    OFFS..   CODE           ?CO??C_STARTUP?0
+000003H   00000AH   000008H   BYTE   UNIT     CODE           ?PR?BEGAIN?MAIN
+00000BH   00000DH   000003H   BYTE   OFFS..   CODE           ?DRI_TIMER0?0000B
+00000EH   000141H   000134H   BYTE   UNIT     CODE           ?C?LIB_CODE
+000142H   000225H   0000E4H   BYTE   UNIT     CODE           ?PR?_INT_DIGITALTUBE_DISPLAYTIME?INT_DIGITALTUBE
+000226H   0002B1H   00008CH   BYTE   UNIT     CODE           ?C_C51STARTUP
+LX51 LINKER/LOCATER V4.66.100.0                                                       03/06/2026  23:24:38  PAGE 2
+
+
+0002B2H   000321H   000070H   BYTE   UNIT     CODE           ?PR?DRI_TIMER0_HANDLER?DRI_TIMER0
+000322H   00038CH   00006BH   BYTE   UNIT     CODE           ?PR?COUNTER?MAIN
+00038DH   0003F0H   000064H   BYTE   UNIT     CODE           ?PR?_DRI_TIMER0_REGISTERCALLBACK?DRI_TIMER0
+0003F1H   00044EH   00005EH   BYTE   UNIT     CODE           ?PR?STOP?MAIN
+00044FH   0004A1H   000053H   BYTE   UNIT     CODE           ?PR?MAIN?MAIN
+0004A2H   0004E6H   000045H   BYTE   UNIT     CODE           ?C_INITSEG
+0004E7H   000514H   00002EH   BYTE   UNIT     CODE           ?PR?INT_BUTTON_SCAN?BOTTON
+000515H   00053DH   000029H   BYTE   UNIT     CODE           ?PR?DRI_TIMER0_INIT?DRI_TIMER0
+00053EH   00055BH   00001EH   BYTE   UNIT     CODE           ?PR?INT_DIGITALTUBE_REFRESH?INT_DIGITALTUBE
+00055CH   00056EH   000013H   BYTE   UNIT     CODE           ?PR?_COM_UTIL_DELAY1MS?COM_UTIL
+00056FH   000581H   000013H   BYTE   UNIT     CODE           ?PR?_INT_DIGITALTUBE_DISPLAYSINGLE?INT_DIGITALTUBE
+000582H   000592H   000011H   BYTE   UNIT     CODE           ?PR?_BUTTON_INIT?BOTTON
+000593H   0005A0H   00000EH   BYTE   UNIT     CODE           ?PR?CLEAR?MAIN
+0005A1H   0005A5H   000005H   BYTE   UNIT     CODE           ?PR?INT_DIGITALTUBE_INIT?INT_DIGITALTUBE
+
+* * * * * * * * *   R E M O V E D     S E G M E N T S   * * * * * * * *
+   *DEL*:           000045H   BYTE   UNIT     CODE           ?PR?_DRI_TIMER0_DEREGISTERCALLBACK?DRI_TIMER0
+   *DEL*:           000003H   BYTE   UNIT     DATA           ?DT?_DRI_TIMER0_DEREGISTERCALLBACK?DRI_TIMER0
+   *DEL*:           000082H   BYTE   UNIT     CODE           ?PR?_INT_DIGITALTUBE_DISPLAYNUM?INT_DIGITALTUBE
+   *DEL*:           000005H   BYTE   UNIT     DATA           ?DT?_INT_DIGITALTUBE_DISPLAYNUM?INT_DIGITALTUBE
+
+
+
+OVERLAY MAP OF MODULE:   .\BUILD\DEBUG\10_SECOND_CHALLENGE (COM_UTIL)
+
+
+FUNCTION/MODULE                                BIT_GROUP   DATA_GROUP 
+--> CALLED FUNCTION/MODULE                    START  STOP  START  STOP
+======================================================================
+DRI_TIMER0_HANDLER/DRI_TIMER0                 ----- -----  0058H 0058H
+
+*** NEW ROOT ********************************
+
+?C_C51STARTUP                                 ----- -----  ----- -----
+  +--> MAIN/MAIN
+  +--> ?C_INITSEG
+
+MAIN/MAIN                                     ----- -----  ----- -----
+  +--> DRI_TIMER0_INIT/DRI_TIMER0
+  +--> INT_DIGITALTUBE_INIT/INT_DIGITALTUBE
+  +--> COUNTER/MAIN
+  +--> _DRI_TIMER0_REGISTERCALLBACK/DRI_TIMER0
+  +--> BEGAIN/MAIN
+  +--> _BUTTON_INIT/BOTTON
+  +--> STOP/MAIN
+  +--> CLEAR/MAIN
+  +--> INT_BUTTON_SCAN/BOTTON
+
+DRI_TIMER0_INIT/DRI_TIMER0                    ----- -----  ----- -----
+
+INT_DIGITALTUBE_INIT/INT_DIGITALTUBE          ----- -----  ----- -----
+
+COUNTER/MAIN                                  ----- -----  ----- -----
+  +--> _INT_DIGITALTUBE_DISPLAYTIME/INT_DIGITALTUBE
+  +--> INT_DIGITALTUBE_REFRESH/INT_DIGITALTUBE
+
+_INT_DIGITALTUBE_DISPLAYTIME/INT_DIGITAL+     ----- -----  0059H 005DH
+... TUBE
+
+INT_DIGITALTUBE_REFRESH/INT_DIGITALTUBE       ----- -----  0059H 0059H
+  +--> _INT_DIGITALTUBE_DISPLAYSINGLE/INT_DIGITALTUBE
+  +--> _COM_UTIL_DELAY1MS/COM_UTIL
+
+_INT_DIGITALTUBE_DISPLAYSINGLE/INT_DIGIT+     ----- -----  ----- -----
+... ALTUBE
+LX51 LINKER/LOCATER V4.66.100.0                                                       03/06/2026  23:24:38  PAGE 3
+
+
+
+_COM_UTIL_DELAY1MS/COM_UTIL                   ----- -----  ----- -----
+
+_DRI_TIMER0_REGISTERCALLBACK/DRI_TIMER0       ----- -----  0059H 005BH
+
+BEGAIN/MAIN                                   ----- -----  ----- -----
+
+_BUTTON_INIT/BOTTON                           ----- -----  ----- -----
+
+STOP/MAIN                                     ----- -----  ----- -----
+
+CLEAR/MAIN                                    ----- -----  ----- -----
+
+INT_BUTTON_SCAN/BOTTON                        ----- -----  ----- -----
+
+?C_INITSEG                                    ----- -----  ----- -----
+
+
+
+PUBLIC SYMBOLS OF MODULE:  .\BUILD\DEBUG\10_SECOND_CHALLENGE (COM_UTIL)
+
+
+      VALUE       CLASS    TYPE      PUBLIC SYMBOL NAME
+      =================================================
+      00000000H   NUMBER   ---       ?C?CODESEG
+      0100013CH   CODE     ---       ?C?ICALL
+      01000140H   CODE     ---       ?C?ICALL2
+      0100000EH   CODE     ---       ?C?LMUL
+      0100012BH   CODE     ---       ?C?ULCMP
+      01000099H   CODE     ---       ?C?ULDIV
+      00000000H   NUMBER   ---       ?C?XDATASEG
+      0100026DH   CODE     ---       ?C_START
+      01000000H   CODE     ---       ?C_STARTUP
+      01000582H   CODE     ---       _button_init
+      0100055CH   CODE     ---       _Com_Util_Delay1ms
+*DEL*:00000000H   CODE     ---       _Dri_Timer0_DeregisterCallback
+      0100038DH   CODE     ---       _Dri_Timer0_RegisterCallback
+*DEL*:00000000H   CODE     ---       _Int_DigitalTube_DisplayNum
+      01000142H   CODE     ---       _Int_DigitalTube_DisplayTime
+      01000003H   CODE     ---       begain
+      0000004CH   DATA     BYTE      button1
+      0000004DH   DATA     BYTE      button2
+      0000004EH   DATA     BYTE      button3
+      01000593H   CODE     ---       clear
+      00000028H   DATA     DWORD     count
+      01000322H   CODE     ---       counter
+      010002B2H   CODE     ---       Dri_Timer0_Handler
+      01000515H   CODE     ---       Dri_Timer0_Init
+      010004E7H   CODE     ---       Int_Button_Scan
+      010005A1H   CODE     ---       Int_DigitalTube_Init
+      0100053EH   CODE     ---       Int_DigitalTube_Refresh
+      0000002CH   DATA     BYTE      isbutton1
+      0000002DH   DATA     BYTE      isbutton2
+      0000002EH   DATA     BYTE      isbutton3
+      0000003FH   DATA     BYTE      isclear
+      00000027H   DATA     BYTE      isstart
+      0100044FH   CODE     ---       main
+      0000004FH   DATA     ---       s_botton
+      0000002FH   DATA     ---       s_codes
+      010003F1H   CODE     ---       stop
+
+
+
+SYMBOL TABLE OF MODULE:  .\BUILD\DEBUG\10_SECOND_CHALLENGE (COM_UTIL)
+
+LX51 LINKER/LOCATER V4.66.100.0                                                       03/06/2026  23:24:38  PAGE 4
+
+
+      VALUE       REP       CLASS    TYPE      SYMBOL NAME
+      ====================================================
+      ---         MODULE    ---      ---       COM_UTIL
+      0100055CH   PUBLIC    CODE     ---       _Com_Util_Delay1ms
+
+      0100055CH   BLOCK     CODE     ---       LVL=0
+      0100055CH   BLOCK     CODE     NEAR LAB  LVL=1
+      00000006H   SYMBOL    DATA     VOID      i
+      00000005H   SYMBOL    DATA     VOID      j
+      ---         BLOCKEND  ---      ---       LVL=1
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       DRI_TIMER0
+      010002B2H   PUBLIC    CODE     ---       Dri_Timer0_Handler
+      0100038DH   PUBLIC    CODE     ---       _Dri_Timer0_RegisterCallback
+      01000515H   PUBLIC    CODE     ---       Dri_Timer0_Init
+
+      01000515H   BLOCK     CODE     ---       LVL=0
+      01000515H   BLOCK     CODE     NEAR LAB  LVL=1
+      00000007H   SYMBOL    DATA     VOID      i
+      ---         BLOCKEND  ---      ---       LVL=1
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      0100038DH   BLOCK     CODE     ---       LVL=0
+      01000393H   BLOCK     CODE     NEAR LAB  LVL=1
+      00000007H   SYMBOL    DATA     VOID      i
+      ---         BLOCKEND  ---      ---       LVL=1
+      ---         BLOCKEND  ---      ---       LVL=0
+      00000007H   SYMBOL    DATA     VOID      i
+
+      010002B2H   BLOCK     CODE     ---       LVL=0
+      010002CFH   BLOCK     CODE     NEAR LAB  LVL=1
+      00000058H   SYMBOL    DATA     VOID      i
+      ---         BLOCKEND  ---      ---       LVL=1
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       INT_DIGITALTUBE
+      0100053EH   PUBLIC    CODE     ---       Int_DigitalTube_Refresh
+      01000142H   PUBLIC    CODE     ---       _Int_DigitalTube_DisplayTime
+      010005A1H   PUBLIC    CODE     ---       Int_DigitalTube_Init
+
+      010005A1H   BLOCK     CODE     ---       LVL=0
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      0100056FH   BLOCK     CODE     ---       LVL=0
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      01000142H   BLOCK     CODE     ---       LVL=0
+      0100014AH   BLOCK     CODE     NEAR LAB  LVL=1
+      0000005DH   SYMBOL    DATA     VOID      i
+      00000008H   SYMBOL    DATA     VOID      pos
+      ---         BLOCKEND  ---      ---       LVL=1
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      0100053EH   BLOCK     CODE     ---       LVL=0
+      0100053EH   BLOCK     CODE     NEAR LAB  LVL=1
+      00000059H   SYMBOL    DATA     VOID      i
+      ---         BLOCKEND  ---      ---       LVL=1
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       BOTTON
+      0000004FH   PUBLIC    DATA     ---       s_botton
+      0000004EH   PUBLIC    DATA     BYTE      button3
+      0000004DH   PUBLIC    DATA     BYTE      button2
+      0000004CH   PUBLIC    DATA     BYTE      button1
+LX51 LINKER/LOCATER V4.66.100.0                                                       03/06/2026  23:24:38  PAGE 5
+
+
+      010004E7H   PUBLIC    CODE     ---       Int_Button_Scan
+      01000582H   PUBLIC    CODE     ---       _button_init
+
+      01000582H   BLOCK     CODE     ---       LVL=0
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      010004E7H   BLOCK     CODE     ---       LVL=0
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       MAIN
+      0000003FH   PUBLIC    DATA     BYTE      isclear
+      0000002FH   PUBLIC    DATA     ---       s_codes
+      0000002EH   PUBLIC    DATA     BYTE      isbutton3
+      0000002DH   PUBLIC    DATA     BYTE      isbutton2
+      0000002CH   PUBLIC    DATA     BYTE      isbutton1
+      00000028H   PUBLIC    DATA     DWORD     count
+      00000027H   PUBLIC    DATA     BYTE      isstart
+      0100044FH   PUBLIC    CODE     ---       main
+      01000593H   PUBLIC    CODE     ---       clear
+      010003F1H   PUBLIC    CODE     ---       stop
+      01000003H   PUBLIC    CODE     ---       begain
+      01000322H   PUBLIC    CODE     ---       counter
+
+      01000322H   BLOCK     CODE     ---       LVL=0
+      01000322H   BLOCK     CODE     NEAR LAB  LVL=1
+      00000026H   SYMBOL    DATA     VOID      i
+      ---         BLOCKEND  ---      ---       LVL=1
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      01000003H   BLOCK     CODE     ---       LVL=0
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      010003F1H   BLOCK     CODE     ---       LVL=0
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      01000593H   BLOCK     CODE     ---       LVL=0
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      0100044FH   BLOCK     CODE     ---       LVL=0
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       ?C_STARTUP
+      01000000H   PUBLIC    CODE     ---       ?C_STARTUP
+
+      ---         MODULE    ---      ---       ?C?LMUL
+      0100000EH   PUBLIC    CODE     ---       ?C?LMUL
+
+      ---         MODULE    ---      ---       ?C?ULDIV
+      01000099H   PUBLIC    CODE     ---       ?C?ULDIV
+
+      ---         MODULE    ---      ---       ?C?ULCMP
+      0100012BH   PUBLIC    CODE     ---       ?C?ULCMP
+
+      ---         MODULE    ---      ---       ?C?ICALL
+      0100013CH   PUBLIC    CODE     ---       ?C?ICALL
+      01000140H   PUBLIC    CODE     ---       ?C?ICALL2
+
+      ---         MODULE    ---      ---       ?C_INIT
+      0100026DH   PUBLIC    CODE     ---       ?C_START
+
+Program Size: data=95.0 xdata=0 const=0 code=1446
+LX51 RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)
