@@ -1,0 +1,2 @@
+.\build\Debug\.obj\src\Com\Com_Util.o,.\build\Debug\.obj\src\main.o TO .\build\Debug\Digital_Tube
+PRINT(.\build\Debug\Digital_Tube.map) REMOVEUNUSED

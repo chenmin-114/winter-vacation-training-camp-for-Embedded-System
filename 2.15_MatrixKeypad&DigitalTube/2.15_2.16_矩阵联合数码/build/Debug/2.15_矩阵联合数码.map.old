@@ -1,0 +1,205 @@
+LX51 LINKER/LOCATER V4.66.100.0                                                         03/06/2026  19:27:36  PAGE 1
+
+
+LX51 LINKER/LOCATER V4.66.100.0, INVOKED BY:
+D:\SOFTWARE\COMPUTERSOFTWARE\KEIL5\C51\BIN\LX51.EXE .\BUILD\DEBUG\.OBJ\SRC\COM\COM_UTIL.O, .\BUILD\DEBUG\.OBJ\SRC\INT\IN
+>> T_DIGITALTUBE.O, .\BUILD\DEBUG\.OBJ\SRC\INT\INT_KEYMATRIX.O, .\BUILD\DEBUG\.OBJ\SRC\MAIN.O TO .\BUILD\DEBUG\2.15_����
+>> �������� PRINT (.\build\Debug\2.15_������������.map) REMOVEUNUSED
+
+
+CPU MODE:     8051 MODE
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  .\BUILD\DEBUG\.OBJ\SRC\COM\COM_UTIL.O (COM_UTIL)
+         COMMENT TYPE 0: C51 V9.60.7.0
+  .\BUILD\DEBUG\.OBJ\SRC\INT\INT_DIGITALTUBE.O (INT_DIGITALTUBE)
+         COMMENT TYPE 0: C51 V9.60.7.0
+  .\BUILD\DEBUG\.OBJ\SRC\INT\INT_KEYMATRIX.O (INT_KEYMATRIX)
+         COMMENT TYPE 0: C51 V9.60.7.0
+  .\BUILD\DEBUG\.OBJ\SRC\MAIN.O (MAIN)
+         COMMENT TYPE 0: C51 V9.60.7.0
+  D:\SOFTWARE\COMPUTERSOFTWARE\KEIL5\C51\LIB\C51S.LIB (?C_STARTUP)
+         COMMENT TYPE 1: A51 / ASM51 Assembler
+  D:\SOFTWARE\COMPUTERSOFTWARE\KEIL5\C51\LIB\C51S.LIB (?C?COPY)
+         COMMENT TYPE 1: A51 / ASM51 Assembler
+  D:\SOFTWARE\COMPUTERSOFTWARE\KEIL5\C51\LIB\C51S.LIB (?C?ULCMP)
+         COMMENT TYPE 1: A51 / ASM51 Assembler
+  D:\SOFTWARE\COMPUTERSOFTWARE\KEIL5\C51\LIB\C51S.LIB (?C_INIT)
+         COMMENT TYPE 1: A51 / ASM51 Assembler
+
+
+ACTIVE MEMORY CLASSES OF MODULE:  .\BUILD\DEBUG\2.15_������������ (COM_UTIL)
+
+BASE        START       END         USED      MEMORY CLASS
+==========================================================
+C:000000H   C:000000H   C:00FFFFH   0002B1H   CODE
+I:000000H   I:000000H   I:00007FH   00002AH   DATA
+C:000000H   C:000000H   C:00FFFFH   000008H   CONST
+I:000000H   I:000000H   I:0000FFH   000001H   IDATA
+
+
+MEMORY MAP OF MODULE:  .\BUILD\DEBUG\2.15_������������ (COM_UTIL)
+
+
+START     STOP      LENGTH    ALIGN  RELOC    MEMORY CLASS   SEGMENT NAME
+=========================================================================
+
+* * * * * * * * * * *   D A T A   M E M O R Y   * * * * * * * * * * * * *
+000000H   000007H   000008H   ---    AT..     DATA           "REG BANK 0"
+000008H   00001FH   000018H   BYTE   UNIT     DATA           ?DT?INT_DIGITALTUBE
+000020H   000029H   00000AH   BYTE   UNIT     DATA           _DATA_GROUP_
+00002AH   00002AH   000001H   BYTE   UNIT     IDATA          ?STACK
+
+* * * * * * * * * * *   C O D E   M E M O R Y   * * * * * * * * * * * * *
+000000H   000002H   000003H   ---    OFFS..   CODE           ?CO??C_STARTUP?0
+000003H   000109H   000107H   BYTE   UNIT     CODE           ?C?LIB_CODE
+00010AH   000195H   00008CH   BYTE   UNIT     CODE           ?C_C51STARTUP
+000196H   00020EH   000079H   BYTE   UNIT     CODE           ?PR?INT_KEYMATRIX_CHECKSW?INT_KEYMATRIX
+00020FH   00023FH   000031H   BYTE   UNIT     CODE           ?PR?_INT_DIGITALTUBE_DISPLAYNUM?INT_DIGITALTUBE
+000240H   00025DH   00001EH   BYTE   UNIT     CODE           ?PR?INT_DIGITALTUBE_REFRESH?INT_DIGITALTUBE
+00025EH   000272H   000015H   BYTE   UNIT     CODE           ?PR?MAIN?MAIN
+000273H   000285H   000013H   BYTE   UNIT     CODE           ?PR?_COM_UTIL_DELAY1MS?COM_UTIL
+000286H   000298H   000013H   BYTE   UNIT     CODE           ?PR?_INT_DIGITALTUBE_DISPLAYSINGLE?INT_DIGITALTUBE
+000299H   0002ABH   000013H   BYTE   UNIT     CODE           ?C_INITSEG
+0002ACH   0002B0H   000005H   BYTE   UNIT     CODE           ?PR?INT_DIGITALTUBE_INIT?INT_DIGITALTUBE
+0002B1H   0002B8H   000008H   BYTE   UNIT     CONST          ?CO?INT_KEYMATRIX
+
+
+LX51 LINKER/LOCATER V4.66.100.0                                                       03/06/2026  19:27:36  PAGE 2
+
+
+
+OVERLAY MAP OF MODULE:   .\BUILD\DEBUG\2.15_������������ (COM_UTIL)
+
+
+FUNCTION/MODULE                                BIT_GROUP   DATA_GROUP 
+--> CALLED FUNCTION/MODULE                    START  STOP  START  STOP
+======================================================================
+?C_C51STARTUP                                 ----- -----  ----- -----
+  +--> MAIN/MAIN
+  +--> ?C_INITSEG
+
+MAIN/MAIN                                     ----- -----  ----- -----
+  +--> INT_DIGITALTUBE_INIT/INT_DIGITALTUBE
+  +--> INT_KEYMATRIX_CHECKSW/INT_KEYMATRIX
+  +--> _INT_DIGITALTUBE_DISPLAYNUM/INT_DIGITALTUBE
+  +--> INT_DIGITALTUBE_REFRESH/INT_DIGITALTUBE
+
+INT_DIGITALTUBE_INIT/INT_DIGITALTUBE          ----- -----  ----- -----
+
+INT_KEYMATRIX_CHECKSW/INT_KEYMATRIX           ----- -----  0020H 0029H
+  +--> _COM_UTIL_DELAY1MS/COM_UTIL
+
+_COM_UTIL_DELAY1MS/COM_UTIL                   ----- -----  ----- -----
+
+_INT_DIGITALTUBE_DISPLAYNUM/INT_DIGITALT+     ----- -----  0020H 0023H
+... UBE
+
+INT_DIGITALTUBE_REFRESH/INT_DIGITALTUBE       ----- -----  0020H 0020H
+  +--> _INT_DIGITALTUBE_DISPLAYSINGLE/INT_DIGITALTUBE
+  +--> _COM_UTIL_DELAY1MS/COM_UTIL
+
+_INT_DIGITALTUBE_DISPLAYSINGLE/INT_DIGIT+     ----- -----  ----- -----
+... ALTUBE
+
+?C_INITSEG                                    ----- -----  ----- -----
+
+
+
+PUBLIC SYMBOLS OF MODULE:  .\BUILD\DEBUG\2.15_������������ (COM_UTIL)
+
+
+      VALUE       CLASS    TYPE      PUBLIC SYMBOL NAME
+      =================================================
+      00000000H   NUMBER   ---       ?C?CODESEG
+      010000D3H   CODE     ---       ?C?COPY
+      010000F9H   CODE     ---       ?C?ULCMP
+      00000000H   NUMBER   ---       ?C?XDATASEG
+      01000151H   CODE     ---       ?C_START
+      01000000H   CODE     ---       ?C_STARTUP
+      01000273H   CODE     ---       _Com_Util_Delay1ms
+      0100020FH   CODE     ---       _Int_DigitalTube_DisplayNum
+      010002ACH   CODE     ---       Int_DigitalTube_Init
+      01000240H   CODE     ---       Int_DigitalTube_Refresh
+      01000196H   CODE     ---       Int_KeyMatrix_CheckSW
+      0100025EH   CODE     ---       main
+
+
+
+SYMBOL TABLE OF MODULE:  .\BUILD\DEBUG\2.15_������������ (COM_UTIL)
+
+      VALUE       REP       CLASS    TYPE      SYMBOL NAME
+      ====================================================
+      ---         MODULE    ---      ---       COM_UTIL
+      01000273H   PUBLIC    CODE     ---       _Com_Util_Delay1ms
+
+LX51 LINKER/LOCATER V4.66.100.0                                                       03/06/2026  19:27:36  PAGE 3
+
+
+      01000273H   BLOCK     CODE     ---       LVL=0
+      01000273H   BLOCK     CODE     NEAR LAB  LVL=1
+      00000006H   SYMBOL    DATA     VOID      i
+      00000005H   SYMBOL    DATA     VOID      j
+      ---         BLOCKEND  ---      ---       LVL=1
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       INT_DIGITALTUBE
+      01000240H   PUBLIC    CODE     ---       Int_DigitalTube_Refresh
+      0100020FH   PUBLIC    CODE     ---       _Int_DigitalTube_DisplayNum
+      010002ACH   PUBLIC    CODE     ---       Int_DigitalTube_Init
+
+      010002ACH   BLOCK     CODE     ---       LVL=0
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      01000286H   BLOCK     CODE     ---       LVL=0
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      0100020FH   BLOCK     CODE     ---       LVL=0
+      01000217H   BLOCK     CODE     NEAR LAB  LVL=1
+      00000007H   SYMBOL    DATA     VOID      i
+      ---         BLOCKEND  ---      ---       LVL=1
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      01000240H   BLOCK     CODE     ---       LVL=0
+      01000240H   BLOCK     CODE     NEAR LAB  LVL=1
+      00000020H   SYMBOL    DATA     VOID      i
+      ---         BLOCKEND  ---      ---       LVL=1
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       INT_KEYMATRIX
+      01000196H   PUBLIC    CODE     ---       Int_KeyMatrix_CheckSW
+
+      01000196H   BLOCK     CODE     ---       LVL=0
+      01000196H   BLOCK     CODE     NEAR LAB  LVL=1
+      00000020H   SYMBOL    DATA     VOID      i
+      00000021H   SYMBOL    DATA     VOID      j
+      00000022H   SYMBOL    DATA     VOID      columns
+      00000026H   SYMBOL    DATA     VOID      lines
+      ---         BLOCKEND  ---      ---       LVL=1
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       MAIN
+      0100025EH   PUBLIC    CODE     ---       main
+
+      0100025EH   BLOCK     CODE     ---       LVL=0
+      0100025EH   BLOCK     CODE     NEAR LAB  LVL=1
+      00000007H   SYMBOL    DATA     VOID      key
+      ---         BLOCKEND  ---      ---       LVL=1
+      ---         BLOCKEND  ---      ---       LVL=0
+
+      ---         MODULE    ---      ---       ?C_STARTUP
+      01000000H   PUBLIC    CODE     ---       ?C_STARTUP
+
+      ---         MODULE    ---      ---       ?C?COPY
+      010000D3H   PUBLIC    CODE     ---       ?C?COPY
+
+      ---         MODULE    ---      ---       ?C?ULCMP
+      010000F9H   PUBLIC    CODE     ---       ?C?ULCMP
+
+      ---         MODULE    ---      ---       ?C_INIT
+      01000151H   PUBLIC    CODE     ---       ?C_START
+
+Program Size: data=43.0 xdata=0 const=8 code=689
+LX51 RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

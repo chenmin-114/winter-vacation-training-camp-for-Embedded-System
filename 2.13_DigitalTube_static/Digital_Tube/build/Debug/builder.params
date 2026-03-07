@@ -1,0 +1,74 @@
+{
+    "name": "Digital_Tube",
+    "target": "Debug",
+    "toolchain": "Keil_C51",
+    "toolchainLocation": "d:\\software\\ComputerSoftware\\keil5\\C51",
+    "toolchainCfgFile": "c:\\Users\\guo12321\\.vscode\\extensions\\cl.eide-3.26.4\\res\\data\\models/8051.keil.model.json",
+    "buildMode": "normal|multhread",
+    "showRepathOnLog": true,
+    "threadNum": 20,
+    "rootDir": "d:\\software\\ComputerSoftwareData\\51\\Digital_Tube",
+    "dumpPath": "build\\Debug",
+    "outDir": "build\\Debug",
+    "incDirs": [
+        "inc",
+        "../../../ComputerSoftware/keil5/C51/INC/STC",
+        "../../../ComputerSoftware/keil5/C51/INC",
+        "src",
+        "src/Com"
+    ],
+    "libDirs": [],
+    "defines": [
+        "__UVISION_VERSION=526"
+    ],
+    "sourceList": [
+        "src/Com/Com_Util.c",
+        "src/main.c"
+    ],
+    "alwaysInBuildSources": [],
+    "sourceParams": {},
+    "options": {
+        "version": 2,
+        "afterBuildTasks": [],
+        "asm-compiler": {},
+        "beforeBuildTasks": [],
+        "c/cpp-compiler": {
+            "optimization-level": "level-8",
+            "optimization-type": "SPEED",
+            "optimization": "8,SPEED"
+        },
+        "global": {
+            "ram-mode": "SMALL",
+            "rom-mode": "LARGE"
+        },
+        "linker": {
+            "output-format": "elf",
+            "remove-unused": true
+        }
+    },
+    "env": {
+        "workspaceFolder": "d:\\software\\ComputerSoftwareData\\51\\Digital_Tube",
+        "workspaceFolderBasename": "Digital_Tube",
+        "OutDir": "d:\\software\\ComputerSoftwareData\\51\\Digital_Tube\\build\\Debug",
+        "OutDirRoot": "build",
+        "OutDirBase": "build\\Debug",
+        "ProjectName": "Digital_Tube",
+        "ConfigName": "Debug",
+        "ProjectRoot": "d:\\software\\ComputerSoftwareData\\51\\Digital_Tube",
+        "ExecutableName": "d:\\software\\ComputerSoftwareData\\51\\Digital_Tube\\build\\Debug\\Digital_Tube",
+        "ChipPackDir": "",
+        "ChipName": "",
+        "SYS_Platform": "win32",
+        "SYS_DirSep": "\\",
+        "SYS_DirSeparator": "\\",
+        "SYS_PathSep": ";",
+        "SYS_PathSeparator": ";",
+        "SYS_EOL": "\r\n",
+        "EIDE_BUILDER_DIR": "c:\\Users\\guo12321\\.vscode\\extensions\\cl.eide-3.26.4\\res\\tools\\win32\\unify_builder",
+        "EIDE_BINARIES_VER": "12.1.1",
+        "EIDE_MSYS": "C:\\Users\\guo12321\\.eide\\bin\\builder\\msys\\bin",
+        "EIDE_PY3_CMD": "C:\\Users\\guo12321\\.eide\\bin\\python36\\python3.exe",
+        "ToolchainRoot": "d:\\software\\ComputerSoftware\\keil5\\C51"
+    },
+    "sysPaths": []
+}

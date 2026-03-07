@@ -1,0 +1,14 @@
+>>> cc
+
+
+
+>>> ld
+
+
+LX51 LINKER/LOCATER V4.66.100.0 - SN: K1DZC-I1J0SC
+COPYRIGHT Copyright (C) 1995-2021, Arm Limited or its Affiliates. All rights reserved.
+@d:\software\ComputerSoftwareData\51\2.15_矩阵联合数码\build\Debug\2.15_矩阵联合数码.lnp .\build\Debug\.obj\src\Com\Com_Util.o,.\build\Debug\.obj\src\Int\Int_DigitalTube.o,.\build\Debug\.obj\src\Int\Int_KeyMatrix.o,.\build\Debug\.obj\src\main.o TO .\build\Debug\2.15_矩阵联合数码
+PRINT(.\build\Debug\2.15_矩阵联合数码.map) REMOVEUNUSED
+
+Program Size: data=43.0 xdata=0 const=8 code=976
+LX51 RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

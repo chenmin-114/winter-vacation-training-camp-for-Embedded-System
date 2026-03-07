@@ -1,0 +1,14 @@
+>>> cc
+
+
+
+>>> ld
+
+
+LX51 LINKER/LOCATER V4.66.100.0 - SN: K1DZC-I1J0SC
+COPYRIGHT Copyright (C) 1995-2021, Arm Limited or its Affiliates. All rights reserved.
+@d:\software\ComputerSoftwareData\51\Digital_Tube\build\Debug\Digital_Tube.lnp .\build\Debug\.obj\src\Com\Com_Util.o,.\build\Debug\.obj\src\main.o TO .\build\Debug\Digital_Tube
+PRINT(.\build\Debug\Digital_Tube.map) REMOVEUNUSED
+
+Program Size: data=19.0 xdata=0 const=0 code=243
+LX51 RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)
