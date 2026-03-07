@@ -1,0 +1,14 @@
+>>> cc
+
+
+
+>>> ld
+
+
+LX51 LINKER/LOCATER V4.66.100.0 - SN: K1DZC-I1J0SC
+COPYRIGHT Copyright (C) 1995-2021, Arm Limited or its Affiliates. All rights reserved.
+@d:\software\ComputerSoftwareData\51\button2\build\Debug\button2.lnp .\build\Debug\.obj\src\Com\Com_Util.o,.\build\Debug\.obj\src\main.o TO .\build\Debug\button2
+PRINT(.\build\Debug\button2.map) REMOVEUNUSED
+
+Program Size: data=9.0 xdata=0 const=0 code=102
+LX51 RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)
